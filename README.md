@@ -25,7 +25,7 @@ and exports clean results to **CSV, JSON and Excel**.
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/playwright-books-scraper.git
+git clone https://github.com/lukasaifrit/playwright-books-scraper.git
 cd playwright-books-scraper
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
